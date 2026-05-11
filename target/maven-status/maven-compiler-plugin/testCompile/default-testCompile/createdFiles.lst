@@ -1,0 +1,8 @@
+com\hotel\model\CorridorTest.class
+com\hotel\strategy\SubCorridorACPowerOptimizationStrategyTest.class
+com\hotel\model\FloorTest.class
+com\hotel\observer\MotionEventTest.class
+com\hotel\model\DeviceTest.class
+com\hotel\model\HotelTest.class
+com\hotel\service\ConsoleHotelPrinterTest.class
+com\hotel\controller\HotelControllerTest.class
